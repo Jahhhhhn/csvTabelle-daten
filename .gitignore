@@ -1,2 +1,6 @@
 alt/
 *.neu
+/aufstellungen_crawl.csv
+/spielereignisse_crawl.csv
+/spielerranglisten_crawl.csv
+/spielerspiele_crawl.csv
